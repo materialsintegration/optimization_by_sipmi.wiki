@@ -64,7 +64,7 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 
 # ワークフロー
 用意したワークフローはSYSWELDを実行するワークフローである。
-![image](uploads/e62da9fd321019c223850996dd737a4f/image.png)
+![image](https://gitlab.mintsys.jp/midev/misrc_optimazation_materials/wikis/uploads/e62da9fd321019c223850996dd737a4f/image.png)
 ## 入力
 付録にある「他のSYSWELDパラメータ」にある=を挟んだ文字列の左側をポート名としたパラメータを受け取る。
 ## 出力
