@@ -64,7 +64,7 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 
 # ワークフロー
 用意したワークフローはSYSWELDを実行するワークフローである。  
-![workflow](wiki/images/workflow_image_001.png)
+![workflow](images/workflow_image_001.png)
 
 
 ## 入力
@@ -156,9 +156,9 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 ## 適用メッシュ構造
 ２D、V型。
 * 全体像  
-![mesh_all](wiki/images/mesh_all.png)
+![mesh_all](images/mesh_all.png)
 * 溶接部アップ
-![mesh_weld_toe](wiki/images/mesh_weld_toe.png)
+![mesh_weld_toe](images/mesh_weld_toe.png)
 
 ## 他のSYSWELDパラメータ
 SYSWELDへ与える他のパラメータは以下の通り。
