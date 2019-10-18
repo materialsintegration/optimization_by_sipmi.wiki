@@ -64,7 +64,7 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 
 # ワークフロー
 用意したワークフローはSYSWELDを実行するワークフローである。  
-![image](https://gitlab.mintsys.jp/midev/misrc_optimazation_materials/wikis/uploads/e62da9fd321019c223850996dd737a4f/image.png)
+![workflow](wiki/images/workflow_image_001.png)
 
 
 ## 入力
@@ -140,7 +140,7 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 31           NO_ID   0.4849702876    4.170824985              0 
 ```
 * 同、散布図  
-![image](uploads/f981a27d307515726a3b8919510ef14b/image.png)
+![sactter_3d_graph_no001](wiki/images/scatter_3d_graph_no001.png)
 # 付録
 
 ## 使用したpythonスクリプト
@@ -156,9 +156,9 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 ## 適用メッシュ構造
 ２D、V型。
 * 全体像  
-![mesh_all](uploads/f8f3756a75363151e4ae924cd88c5f5c/mesh_all.png)
+![mesh_all](wiki/images/mesh_all.png)
 * 溶接部アップ
-![mesh_weld_toe](uploads/bee049aa26ad0fab14bbdc834d48a275/mesh_weld_toe.png)
+![mesh_weld_toe](wiki/images/mesh_weld_toe.png)
 
 ## 他のSYSWELDパラメータ
 SYSWELDへ与える他のパラメータは以下の通り。
