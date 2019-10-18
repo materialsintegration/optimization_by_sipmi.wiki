@@ -63,8 +63,10 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 * no_hessiansを指定
 
 # ワークフロー
-用意したワークフローはSYSWELDを実行するワークフローである。
+用意したワークフローはSYSWELDを実行するワークフローである。  
 ![image](https://gitlab.mintsys.jp/midev/misrc_optimazation_materials/wikis/uploads/e62da9fd321019c223850996dd737a4f/image.png)
+
+
 ## 入力
 付録にある「他のSYSWELDパラメータ」にある=を挟んだ文字列の左側をポート名としたパラメータを受け取る。
 ## 出力
