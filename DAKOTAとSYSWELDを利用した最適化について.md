@@ -140,7 +140,7 @@ SYSWELDのパラメータのうち、以下の２つを説明変数として採�
 31           NO_ID   0.4849702876    4.170824985              0 
 ```
 * 同、散布図  
-![sactter_3d_graph_no001](wiki/images/scatter_3d_graph_no001.png)
+![sactter_3d_graph_no001](images/scatter_3d_graph_no001.png)
 # 付録
 
 ## 使用したpythonスクリプト
