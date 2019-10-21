@@ -5,6 +5,7 @@ DAKOTAを最適化のツールとして利用し、最適化の説明変数と�
 ![mermaid_image_001](images/mermaid_image_001.png)
 
 ## バージョン
+検証に使用したバージョンを下記に記す。
 Dakota：6.7
 SYSWELD：11.x/12.x/13.x/15.x
 
