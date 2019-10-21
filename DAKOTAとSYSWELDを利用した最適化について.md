@@ -139,6 +139,9 @@ tabulargraphics.datの内容は、左から評価回数、目的関数のID(今�
 ![sactter_3d_graph_no001](images/scatter_3d_graph_no001.png)
 # 付録
 
+## 参考図書など
+[Dakota](https://dakota.sandia.gov)
+
 ## 使用したpythonスクリプト
 * workflow_python_lib/workflow_execute.py  
   汎用ワークフロー実行スクリプト。
