@@ -2,16 +2,7 @@ Dakotaを利用して、Rosenbrock関数の評価を行い、最適化を行い�
 
 ## 概要
 Rosenbrockの最適化の変数として、入力値XとYを変数とし、Rosenbrock関数を目的関数として、最適化の評価を行った。
-```mermaid
-graph TD;
-dakota001[Dakota最適化ツール]
-dakota002[interface:Rosenbrock関数の駆動スクリプト]
-dakota003[response:戻り値を評価]
-
-dakota001==>dakota002
-dakota003==>dakota001
-dakota002==>dakota003
-```
+![mermaid_image_002](images/mermaid_image_002.png)
 
 ## 環境
 評価に使用した環境を以下に記す。
@@ -93,4 +84,4 @@ Rosenbrockの２つの入力を変数として使用する。値は、２変数�
   34           NO_ID    1.004088925     1.00824146 1.693918319e-05 
   ```
 * 離散図  
-![tabulargraphics.png](uploads/8de3125e42a0841d608737d557adbe0d/image.png)
+![tabulargraphics.png](images/tabulargraphics.png)
