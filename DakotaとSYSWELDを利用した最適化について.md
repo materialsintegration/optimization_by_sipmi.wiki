@@ -159,7 +159,7 @@ tabulargraphics.datの内容は、左から評価回数、目的関数のID(今�
 * 溶接部アップ
 ![mesh_weld_toe](images/mesh_weld_toe.png)
 
-## 1000℃付近の状態図
+## 1000℃付近の温度分布図
 ![WFAS_V_POST1000_001](images/WFAS_V_POST1000_001.jpeg)
 
 ## 他のSYSWELDパラメータ
