@@ -1,7 +1,5 @@
-Python: BayesianOptimizationパッケージを使用した最適化の試行錯誤
-
 ## 概要
-pythonの最適化パッケージの一つであり、最適化手法の一つである、Bayse推定による最適化の検証をまとめる。
+Python: BayesianOptimizationパッケージ（以下bayes推定とする）を使用して最適化をおこなうが、複数変数だと局所解を求めにくい。他方Dakotaは与える初期値により局所解を求める時間や試行回数が違ってくる。よって、bayes推定により得られた最適解をDakotaの初期値としてあたえ、最適化を試みる。bayes推定自体は実行する毎に解が変わるので、10回ほど実行してみる。
 
 ※Bayse推定による最適化の詳細は[参考ページ]()による。
 
@@ -9,6 +7,7 @@ pythonの最適化パッケージの一つであり、最適化手法の一つ�
 * OS：CentOS7.x
 * python：3.6
 * py_bayesian_optimization：1.0.1
+* Dakota：6.7
 
 ## 最適化の対象
 Rosenbrock関数の最適化
