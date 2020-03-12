@@ -36,8 +36,8 @@ def rosenbrock(x, y):
 
 # 試行の結果
 ## 確からしさ
-Python: BayesianOptimizationの実際の離散図である。以下に挙げる試行8回分の最適解のプロット図。本最適化パッケージがどの程度の確からしさを持っているかを確認した。  
-![image](images/image.png)  
+Python: BayesianOptimizationの実際の離散図である。以下に挙げる試行8回分の最適解のプロット図[@testo:test_optimize]。本最適化パッケージがどの程度の確からしさを持っているかを確認した。  
+![image](images/image.png){"#testo:test_optimize}  
 obj_funcが-3019.59938412702の場合を除いて、ほぼ望んた通りの結果となっている。
 
 ## 結果
