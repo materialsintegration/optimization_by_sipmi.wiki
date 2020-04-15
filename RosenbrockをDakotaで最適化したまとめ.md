@@ -1,6 +1,4 @@
-[^1]: Dakotaとは
-
-Dakota*1を利用して、Rosenbrock関数*2の評価を行い、最適化を行い、最適解を導き出した。そのまとめ。
+Dakota*1を利用して、Rosenbrock関数*2の評価を行い、最適化を行い、最適解を導き出した。そのまとめである。
 
 ※１：Dakota とは米国サンディア国立研究所で開発されたオープンソースの最適化システムである。各種最適化、感度解析、パラメー
 タ同定および信頼性解析に取り組み可能な手法が多数搭載されている。
@@ -9,7 +7,26 @@ Dakota*1を利用して、Rosenbrock関数*2の評価を行い、最適化を行
 
 ## 概要
 Rosenbrockの最適化の変数として、入力値XとYを変数とし、Rosenbrock関数を目的関数として、最適化の評価を行った。
-![mermaid_image_002](images/mermaid_image_002.png)
+
+```mermaid
+
+   graph TD;
+    dakota000[Dakota最適化ツール]
+    dakota001{判定}
+    dakota002[interface:Rosenbrock関数の駆動スクリプト]
+    dakota003[response:戻り値を評価]
+    dakota004[終了]
+
+    dakota000==>|実行開始|dakota001
+    dakota001==>|パラメータ生成|dakota002
+    dakota001==>|終了|dakota004
+    dakota003==>dakota001
+    dakota002==>|postprocess|dakota003
+
+```
+
+Rosenbrock関数は以下の図のような入力（底辺）と出力（縦軸）を得る。
+![rosenbrock-graph.png](images/Rosenbrock-Graph.png)
 
 ## 環境
 評価に使用した環境を以下に記す。
