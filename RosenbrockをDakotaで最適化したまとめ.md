@@ -41,6 +41,45 @@ Dakotaの実行に関して、簡単に説明する。
 
 ## パラメータファイル
 Dakotaの駆動には、まずパラメータファイルが必要である。いくつかのテンプレートをDakotaが用意しているので、それを使用してパラメータファイルを作成する。パラメータファイルは以下の構造を持つ。主な変更点を以下に列挙する。それぞれについて記述する。
+
+* パラメータファイルの例
+```
+  
+  environment,
+      graphics
+      tabular_graphics_data
+         tabular_graphics_file = 'tabulargraphics.dat'
+  
+  method, conmin_frcg 
+       id_method ="frcg" 
+       max_iterations = 10000
+       convergence_tolerance=1e-7
+       scaling
+    
+  variables,
+      continuous_design = 2
+        cdv_initial_point =  0.0    0.0
+        cdv_lower_bounds  = -5.0   -5.0
+        cdv_upper_bounds  =  5.0    5.0
+        cdv_descriptor    =  'V001' 'V002'  
+        cdv_scale_type  'value' 
+        cdv_scales  0.01
+    
+  interface,
+       system #asynch evaluation_concurrency = 5
+        analysis_driver = 'simulator_script.sh'
+        parameters_file = 'params.in'
+        results_file = 'results.out'
+        dprepro
+    
+  responses,
+      objective_functions = 1
+      numerical_gradients
+        method_source dakota
+        interval_type central
+        fd_step_size = 1
+      no_hessians
+```
 * method：最適化手法の指定
 * variables：変数の指定
 * interface：目的関数の駆動法の指定
@@ -71,7 +110,7 @@ Rosenbrockの２つの入力を変数として使用する。値は、２変数�
 ## 検証
 * 評価全体  
   ７８回の評価を行い、全体として11秒かかった。
-* 評価結果
+* 評価結果は以下の通りで、想定通りの最適値に収束している。
   ```
   %eval_id interface              x              y         obj_fn 
   1            NO_ID           1.05           1.05       0.278125 
@@ -109,5 +148,6 @@ Rosenbrockの２つの入力を変数として使用する。値は、２変数�
   33           NO_ID    1.004052708    1.008240681 1.783675208e-05 
   34           NO_ID    1.004088925     1.00824146 1.693918319e-05 
   ```
-* 離散図  
+* 試行結果
+  
 ![tabulargraphics.png](images/tabulargraphics.png)

@@ -1,19 +1,39 @@
 表題の通り、DakotaとSYSWELDを利用した最適化についての記述である。
 
 # 概要
+
 Dakotaを最適化のツールとして利用し、最適化の変数としてSYSWELDの溶接シミュレーション用パラメータのうち、入熱量と溶接終了時間を用い、目的関数としてSYSWELDの溶接シミュレーションの計算を行った。結果から最高到達温度を取り出し、これを目的の温度（例えば1000℃）に近づける最適化の評価を行い、最適な入熱量と溶接終了時間を求めた。ここでは最適化手法は「制約付き最小化共役勾配最適化法」を主に使用した。  
 ![mermaid_image_001](images/mermaid_image_001.png)
+
+```mermaid
+    graph TD;
+    dakota001[Dakota最適化ツール]
+    dakota002[interface:WF-API駆動スクリプト]
+    dakota004[response:戻り値を評価]
+    dakota003[MIntシステム:ワークフロー実行]
+
+    dakota001==>dakota002
+    dakota004==>dakota001
+    dakota002==>dakota003
+    dakota003==>dakota004
+```
 
 ## バージョン
 検証に使用したバージョンを下記に記す。
 * Dakota：6.7
 * SYSWELD：11.x/12.x/13.x/15.x
+* CentOS 7.x
+* Python3.6(MIntシステムAPI駆動用)
+
+Dakotaの制御やパラメータについては[ホームページ又はオンラインマニュアル](https://dakota.sandia.gov)などを参考にした。
 
 ## 実行結果の評価
 Dakota実行時の標準出力への出力をログとして記録する。これが詳細な最適化評価の結果となる。他に、「tabulargraphics.dat」というファイルが出力される。これは変数と評価の履歴のみである。これを散布図などに出力すると履歴が図示される。後述するスクリプトで簡単に３Dグラフが作れる。これらから最適な入力パラメータを判断することとなる。
 
 # Dakotaパラメータファイル
+
 Dakotaの駆動には、まずパラメータファイルが必要である。いくつかのテンプレートをDakotaが用意しているので、それを使用してパラメータファイルを作成する。パラメータファイルは以下の構造を持つ。主な変更点を以下に列挙する。それぞれについて記述する。
+
 * method：最適化手法の指定
 * variables：変数の指定
 * interface：目的関数の駆動法の指定
@@ -135,12 +155,10 @@ tabulargraphics.datの内容は、左から評価回数、目的関数のID(今�
 30           NO_ID   0.4849703325    4.170824984              0 
 31           NO_ID   0.4849702876    4.170824985              0 
 ```
-* 同、散布図  
+* 結果
+ 
 ![sactter_3d_graph_no001](images/scatter_3d_graph_no001.png)
 # 付録
-
-## 参考図書など
-[Dakota](https://dakota.sandia.gov)
 
 ## 使用したpythonスクリプト
 * workflow_python_lib/workflow_execute.py  
@@ -153,13 +171,14 @@ tabulargraphics.datの内容は、左から評価回数、目的関数のID(今�
   セッション毎の出力を別名保存する統括シェルスクリプト
 
 ## 適用メッシュ構造
-２D、V型。
+この解析で使用したメッシュ構造は、２次元である。
 * 全体像  
 ![mesh_all](images/mesh_all.png)
 * 溶接部アップ
 ![mesh_weld_toe](images/mesh_weld_toe.png)
 
-## 1000℃付近の温度分布図
+## 入熱部付近の温度分布図
+温度分布（入熱部付近）の画像である。
 ![WFAS_V_POST1000_001](images/WFAS_V_POST1000_001.jpeg)
 
 ## 他のSYSWELDパラメータ
