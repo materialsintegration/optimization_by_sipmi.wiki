@@ -1,6 +1,6 @@
-Dakota[^1]を利用して、Rosenbrock関数の評価を行い、最適化を行い、最適解を導き出した。そのまとめ。
+Dakota[^Dakotaとは]を利用して、Rosenbrock関数の評価を行い、最適化を行い、最適解を導き出した。そのまとめ。
 
-[^1]:Dakotaとは
+[^Dakotaとは]: Dakotaとは
 
 ## 概要
 Rosenbrockの最適化の変数として、入力値XとYを変数とし、Rosenbrock関数を目的関数として、最適化の評価を行った。
