@@ -8,7 +8,7 @@ Dakota*1を利用して、Rosenbrock関数*2の評価を行い、最適化を行
 ## 概要
 Rosenbrockの最適化の変数として、入力値XとYを変数とし、Rosenbrock関数を目的関数として、最適化の評価を行った。
 
-![rosenblock-dakota-flow.png](images/mermaid-8c92f4519d7660af36caa0be620de8d225bfef28)
+![rosenblock-dakota-flow.png](images/mermaid-8c92f4519d7660af36caa0be620de8d225bfef28.png)
 
 ```mermaid
 
